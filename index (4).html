@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shilpa Jain | Product Manager – Fintech, Digital Lending & Onboarding</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            navy: '#0F172A',
+            fintech: '#1D4ED8',
+            emeraldAccent: '#059669',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @media print {
+      body * { visibility: hidden; }
+      #resume-printable, #resume-printable * { visibility: visible; }
+      #resume-printable {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        padding: 0;
+        margin: 0;
+        box-shadow: none !important;
+      }
+      .no-print { display: none !important; }
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <a href="#" class="flex items-center gap-2.5">
+          <span class="w-9 h-9 rounded-lg bg-fintech text-white font-display font-bold flex items-center justify-center text-sm tracking-tight">SJ</span>
+          <div>
+            <span class="font-display font-bold text-slate-900 text-base block leading-none">Shilpa Jain</span>
+            <span class="text-[11px] font-medium text-slate-500 tracking-wide uppercase">Fintech Product Manager</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#about" class="hover:text-fintech transition">About</a>
+          <a href="#impact" class="hover:text-fintech transition">Impact</a>
+          <a href="#case-studies" class="hover:text-fintech transition">Case Studies</a>
+          <a href="#experience" class="hover:text-fintech transition">Journey</a>
+          <a href="#skills" class="hover:text-fintech transition">Skills</a>
+          <button onclick="openResumeModal()" class="text-fintech font-semibold hover:text-blue-800 transition">Resume</button>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-3">
+          <a href="#contact" class="px-4 py-2 rounded-lg bg-navy text-white text-sm font-medium hover:bg-slate-800 transition shadow-sm">
+            Get in Touch
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 text-sm font-medium">
+      <a href="#about" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-fintech">About</a>
+      <a href="#impact" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-fintech">Impact</a>
+      <a href="#case-studies" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-fintech">Case Studies</a>
+      <a href="#experience" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-fintech">Journey</a>
+      <a href="#skills" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-fintech">Skills</a>
+      <button onclick="toggleMobileMenu(); openResumeModal();" class="block w-full text-left py-2 text-fintech font-semibold">Resume</button>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block py-2 text-slate-900 font-semibold">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="about" class="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-slate-100/70 pt-14 pb-16 sm:pt-20 sm:pb-24 border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold mb-6">
+          <span class="w-2 h-2 rounded-full bg-emeraldAccent animate-pulse"></span>
+          Open to Product Manager / Fintech Lending Roles
+        </div>
+
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] text-navy tracking-tight leading-[1.12]">
+          Shilpa Jain
+        </h1>
+        <p class="mt-3 font-display font-bold text-xl sm:text-2xl text-fintech">
+          Product Manager | Fintech, Digital Lending &amp; Onboarding (LOS, LMS, VKYC)
+        </p>
+
+        <p class="mt-6 text-base sm:text-lg text-slate-600 leading-relaxed">
+          Product leader with <strong class="text-slate-900 font-semibold">12+ years of domain experience</strong> building, scaling, and optimizing digital lending, onboarding, and KYC platforms across Retail Banking (<strong class="text-slate-900 font-semibold">HDFC Bank</strong>) and Enterprise Fintech SaaS (<strong class="text-slate-900 font-semibold">Lentra AI</strong>). Proven track record of owning end-to-end product lifecycles—eliminating funnel drop-offs, orchestrating multi-bureau and credit APIs, and shipping <strong class="text-slate-900 font-semibold">10-second straight-through processing (STP)</strong> loan journeys.
+        </p>
+
+        <!-- Primary & Secondary CTAs -->
+        <div class="mt-8 flex flex-wrap items-center gap-3.5">
+          <a href="#case-studies" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-fintech text-white font-semibold text-sm shadow-sm hover:bg-blue-800 transition">
+            Explore Case Studies
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+            </svg>
+          </a>
+
+          <button onclick="openResumeModal()" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-navy text-white font-semibold text-sm shadow-sm hover:bg-slate-800 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+            </svg>
+            My Resume
+          </button>
+
+          <a href="https://www.linkedin.com/in/shilpa-jain-9625a4241" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-white border border-slate-300 text-slate-800 font-semibold text-sm hover:border-fintech hover:text-fintech transition">
+            <svg class="w-4 h-4 text-[#0A66C2]" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+            </svg>
+            LinkedIn
+          </a>
+        </div>
+
+        <!-- Contact Metadata Strip -->
+        <div class="mt-8 pt-6 border-t border-slate-200 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-600">
+          <span class="inline-flex items-center gap-1.5">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Ahmedabad, India
+          </span>
+          <a href="mailto:shilpa.9.21@gmail.com" class="inline-flex items-center gap-1.5 hover:text-fintech transition">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            shilpa.9.21@gmail.com
+          </a>
+          <a href="tel:+916351350894" class="inline-flex items-center gap-1.5 hover:text-fintech transition">
+            <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            +91 63513 50894
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key Impact Metrics Bar -->
+  <section id="impact" class="py-10 bg-white border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="font-display font-extrabold text-3xl text-fintech">12+ Years</div>
+          <div class="mt-1.5 text-sm font-semibold text-navy">Lending &amp; Fintech Domain</div>
+          <p class="mt-1 text-xs text-slate-500">Retail banking &amp; B2B SaaS lending product delivery across India.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="font-display font-extrabold text-3xl text-emeraldAccent">10 Seconds</div>
+          <div class="mt-1.5 text-sm font-semibold text-navy">STP Instant Loan Disbursal</div>
+          <p class="mt-1 text-xs text-slate-500">Zero-touch straight-through processing for pre-approved customers.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="font-display font-extrabold text-3xl text-emeraldAccent">~30% Gain</div>
+          <div class="mt-1.5 text-sm font-semibold text-navy">Operational Productivity</div>
+          <p class="mt-1 text-xs text-slate-500">Lowered KYC cost per disbursal via automated VKYC &amp; API flows.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="font-display font-extrabold text-3xl text-fintech">5+ Tier-1</div>
+          <div class="mt-1.5 text-sm font-semibold text-navy">Banks &amp; NBFCs Scaled</div>
+          <p class="mt-1 text-xs text-slate-500">Enterprise rollouts + 500+ branch enablement PAN-India.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Product Case Studies -->
+  <section id="case-studies" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-fintech">Product Portfolio</span>
+          <h2 class="mt-1 font-display font-extrabold text-2xl sm:text-3xl text-navy">Featured Product Case Studies</h2>
+          <p class="mt-2 text-sm sm:text-base text-slate-600 max-w-2xl">
+            End-to-end shipped lending products, API-led B2B SaaS deployments, and 0-to-1 product strategy teardowns.
+          </p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="flex flex-wrap gap-2" id="filter-tabs">
+          <button onclick="filterCases('all')" data-filter="all" class="filter-btn active px-3.5 py-2 rounded-lg text-xs font-semibold bg-navy text-white transition">All (4)</button>
+          <button onclick="filterCases('enterprise')" data-filter="enterprise" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-slate-300 transition">Enterprise Lending</button>
+          <button onclick="filterCases('saas')" data-filter="saas" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-slate-300 transition">B2B Fintech SaaS</button>
+          <button onclick="filterCases('zero-to-one')" data-filter="zero-to-one" class="filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-slate-300 transition">0-to-1 Strategy</button>
+        </div>
+      </div>
+
+      <!-- Case Study Cards Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="cases-grid">
+        <!-- Card 1 -->
+        <article data-category="enterprise" class="case-card group bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-blue-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-fintech text-xs font-semibold">Enterprise Banking</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold">10s STP Disbursal</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">e-Mandate / NACH</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy group-hover:text-fintech transition">
+              Scaling 'PL 10 Seconds' &amp; e-Mandate Automation at HDFC Bank
+            </h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Re-engineered legacy underwriting and FinnOne disbursement workflows into a zero-touch, 10-second instant personal loan journey and digitized e-Mandate workflows across 5 retail asset portfolios PAN-India.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <span class="text-slate-400 block">Disbursal TAT</span>
+                <span class="font-bold text-emeraldAccent text-sm">Days → 10 Seconds</span>
+              </div>
+              <div>
+                <span class="text-slate-400 block">Rollout Scale</span>
+                <span class="font-bold text-navy text-sm">500+ Locations / 5 Portfolios</span>
+              </div>
+            </div>
+          </div>
+          <button onclick="openCaseModal('hdfc')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-50 group-hover:bg-fintech text-slate-800 group-hover:text-white font-semibold text-sm border border-slate-200 group-hover:border-fintech transition flex items-center justify-center gap-2">
+            Read Full Case Study
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+        </article>
+
+        <!-- Card 2 -->
+        <article data-category="saas" class="case-card group bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-blue-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md bg-blue-50 text-fintech text-xs font-semibold">B2B Fintech SaaS</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-50 text-emerald-700 text-xs font-semibold">~30% Productivity</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">VKYC &amp; BREX APIs</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy group-hover:text-fintech transition">
+              Enterprise Video KYC &amp; Modular Lending Rollout at Lentra AI
+            </h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Owned product configuration, RBI compliance workflows, and GTM delivery for VKYC and modular lending APIs across 5+ Tier-1 banks and NBFCs including Federal Bank, Aditya Birla Finance, and TVS Credit.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <span class="text-slate-400 block">Ops Efficiency</span>
+                <span class="font-bold text-emeraldAccent text-sm">+30% Productivity Gain</span>
+              </div>
+              <div>
+                <span class="text-slate-400 block">Modules Shipped</span>
+                <span class="font-bold text-navy text-sm">VKYC, BREX, Multi-Bureau</span>
+              </div>
+            </div>
+          </div>
+          <button onclick="openCaseModal('lentra')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-50 group-hover:bg-fintech text-slate-800 group-hover:text-white font-semibold text-sm border border-slate-200 group-hover:border-fintech transition flex items-center justify-center gap-2">
+            Read Full Case Study
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+        </article>
+
+        <!-- Card 3 -->
+        <article data-category="zero-to-one" class="case-card group bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-blue-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md bg-purple-50 text-purple-700 text-xs font-semibold">Product Strategy</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">Funnel Optimization</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">RBI KYC Compliance</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy group-hover:text-fintech transition">
+              Digital Lending &amp; VKYC Onboarding Teardown
+            </h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Structured product teardown analyzing the friction between strict RBI KYC mandates and mobile onboarding conversion rates, proposing an API-orchestrated fallback and progressive profiling architecture.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <span class="text-slate-400 block">Focus Area</span>
+                <span class="font-bold text-navy text-sm">Regulatory vs. Conversion</span>
+              </div>
+              <div>
+                <span class="text-slate-400 block">North Star Metric</span>
+                <span class="font-bold text-emeraldAccent text-sm">1st-Attempt VKYC Pass %</span>
+              </div>
+            </div>
+          </div>
+          <button onclick="openCaseModal('teardown')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-50 group-hover:bg-fintech text-slate-800 group-hover:text-white font-semibold text-sm border border-slate-200 group-hover:border-fintech transition flex items-center justify-center gap-2">
+            Read Full Case Study
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+        </article>
+
+        <!-- Card 4 -->
+        <article data-category="zero-to-one" class="case-card group bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 shadow-sm hover:shadow-md hover:border-blue-300 transition flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center gap-2 mb-4">
+              <span class="px-2.5 py-1 rounded-md bg-purple-50 text-purple-700 text-xs font-semibold">0-to-1 Product PRD</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">RICE Prioritization</span>
+              <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium">Retention Loops</span>
+            </div>
+            <h3 class="font-display font-bold text-xl text-navy group-hover:text-fintech transition">
+              VitaFit – Consumer Health &amp; Habit Retention PRD
+            </h3>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+              End-to-end Product Requirements Document (PRD), user personas, low-fidelity onboarding wireframes, and RICE-prioritized MVP roadmap for a digital fitness engagement platform focused on Day-30 retention.
+            </p>
+            <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 gap-3 text-xs">
+              <div>
+                <span class="text-slate-400 block">Deliverables</span>
+                <span class="font-bold text-navy text-sm">PRD, Personas, Wireframes</span>
+              </div>
+              <div>
+                <span class="text-slate-400 block">Prioritization</span>
+                <span class="font-bold text-emeraldAccent text-sm">RICE-Scored MVP Roadmap</span>
+              </div>
+            </div>
+          </div>
+          <button onclick="openCaseModal('vitafit')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-slate-50 group-hover:bg-fintech text-slate-800 group-hover:text-white font-semibold text-sm border border-slate-200 group-hover:border-fintech transition flex items-center justify-center gap-2">
+            Read Full Case Study
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Career Timeline & Intentional Sabbatical -->
+  <section id="experience" class="py-16 sm:py-20 bg-white border-y border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <span class="text-xs font-bold uppercase tracking-wider text-fintech">Career Progression</span>
+        <h2 class="mt-1 font-display font-extrabold text-2xl sm:text-3xl text-navy">Experience &amp; Product Transition</h2>
+        <p class="mt-2 text-sm sm:text-base text-slate-600">
+          Combining 12+ years of banking and enterprise fintech execution with structured 0-to-1 Product Management mastery.
+        </p>
+      </div>
+
+      <div class="relative border-l-2 border-slate-200 ml-3 sm:ml-4 space-y-10">
+        <!-- Role 1: Sabbatical -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-emeraldAccent ring-4 ring-emerald-50"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-navy">Product Management Fellow &amp; Independent Consultant (Career Sabbatical)</h3>
+            <span class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-800 text-xs font-semibold">June 2023 – Present</span>
+          </div>
+          <p class="text-sm font-medium text-slate-500 mt-0.5">Independent Fintech &amp; Product Portfolio • Ahmedabad, India</p>
+          <p class="mt-3 text-sm text-slate-600 leading-relaxed">
+            Completed a planned family sabbatical while actively transitioning 12+ years of Banking and B2B Fintech SaaS domain depth into formal Product Management—mastering Product-Led Growth (PLG), Product-Market Fit (PMF), MVP scoping, user research, and authoring end-to-end PRDs and wireframes.
+          </p>
+        </div>
+
+        <!-- Role 2: Lentra AI -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-fintech ring-4 ring-blue-50"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-navy">Senior Business Analyst (Product Owner – Digital Lending &amp; Onboarding)</h3>
+            <span class="px-3 py-1 rounded-full bg-blue-50 text-fintech text-xs font-semibold">Nov 2021 – May 2023</span>
+          </div>
+          <p class="text-sm font-medium text-slate-500 mt-0.5">Lentra AI • Ahmedabad, India</p>
+          <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc list-inside">
+            <li>Owned product configuration, compliance workflows, and GTM delivery for VKYC and digital onboarding across 5+ Tier-1 banks and NBFCs (HDFC Bank, Federal Bank, Aditya Birla Finance, HDB Financial, TVS Credit), driving ~30% operational productivity gains.</li>
+            <li>Authored PRDs and functional specs for modular lending products (GoNoGo, Multi-Bureau, BREX, LMS, Video PD, GoGetr, FileX) and validated REST APIs via Postman.</li>
+            <li>Led Agile Scrum ceremonies and iterated on VKYC user flows to improve first-attempt verification completion.</li>
+          </ul>
+        </div>
+
+        <!-- Role 3: HDFC Bank -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-fintech ring-4 ring-blue-50"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display font-bold text-lg sm:text-xl text-navy">Deputy Manager (Product Owner – Digital Lending &amp; Transformation)</h3>
+            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-semibold">Aug 2012 – Sept 2021</span>
+          </div>
+          <p class="text-sm font-medium text-slate-500 mt-0.5">HDFC Bank • India</p>
+          <ul class="mt-3 space-y-2 text-sm text-slate-600 list-disc list-inside">
+            <li>Spearheaded end-to-end product execution for HDFC Bank’s flagship <strong>'PL 10 Seconds'</strong> instant personal loan journey, delivering a zero-touch 10-second STP experience.</li>
+            <li>Digitized e-Mandate and automated disbursement workflows across 5 retail asset portfolios PAN-India, cutting mandate TAT from days to minutes and reducing NACH rejections.</li>
+            <li>Orchestrated delivery across credit, risk, compliance, and Nucleus Software (FinnOne), leading UAT and enablement across 500+ banking locations.</li>
+          </ul>
+        </div>
+
+        <!-- Role 4: Arihant Investments -->
+        <div class="relative pl-7 sm:pl-9">
+          <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-300"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-display font-bold text-base sm:text-lg text-navy">Investment Associate</h3>
+            <span class="px-3 py-1 rounded-full bg-slate-100 text-slate-600 text-xs font-medium">Sept 2008 – July 2012</span>
+          </div>
+          <p class="text-sm font-medium text-slate-500 mt-0.5">Arihant Investments • Rajasthan, India</p>
+          <p class="mt-2 text-sm text-slate-600">Managed investment portfolios and financial planning for HNI clients, translating risk appetites into tailored wealth advisory solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Competencies, Education & Certifications -->
+  <section id="skills" class="py-16 sm:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-10">
+        <span class="text-xs font-bold uppercase tracking-wider text-fintech">Capabilities &amp; Credentials</span>
+        <h2 class="mt-1 font-display font-extrabold text-2xl sm:text-3xl text-navy">Core Competencies &amp; Education</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Skill Pillar 1 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-blue-50 text-fintech flex items-center justify-center font-bold mb-4">PM</div>
+          <h3 class="font-display font-bold text-lg text-navy">Product Management</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Product Discovery</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Roadmapping</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">PRDs &amp; User Stories</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">RICE &amp; MoSCoW</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">GTM Execution</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Funnel Optimization</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Agile &amp; Scrum</span>
+          </div>
+        </div>
+
+        <!-- Skill Pillar 2 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emeraldAccent flex items-center justify-center font-bold mb-4">₹</div>
+          <h3 class="font-display font-bold text-lg text-navy">Fintech &amp; Digital Lending</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">LOS &amp; LMS</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Video KYC (VKYC)</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Instant Personal Loans</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">e-Mandate / NACH</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">BREX &amp; Multi-Bureau</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">10s STP Workflows</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">RBI Compliance</span>
+          </div>
+        </div>
+
+        <!-- Skill Pillar 3 -->
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm">
+          <div class="w-10 h-10 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center font-bold mb-4">&lt;/&gt;</div>
+          <h3 class="font-display font-bold text-lg text-navy">Technical &amp; Analytical</h3>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">REST APIs (Postman)</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Funnel &amp; KPI Analytics</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Wireframing &amp; Flows</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">UAT &amp; Phased Rollouts</span>
+            <span class="px-2.5 py-1 rounded-md bg-slate-100 text-slate-700 text-xs font-medium">Nucleus FinnOne</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Education & Certifications Row -->
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm">
+          <h3 class="font-display font-bold text-base text-navy uppercase tracking-wide text-xs text-slate-400">Education</h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li class="flex justify-between gap-2"><span class="font-semibold text-navy">Master of Business Administration (MBA)</span><span class="text-slate-500">IIPM Ahmedabad</span></li>
+            <li class="flex justify-between gap-2"><span class="font-semibold text-navy">CMA – Inter</span><span class="text-slate-500">ICMAI</span></li>
+            <li class="flex justify-between gap-2"><span class="font-semibold text-navy">Bachelor of Computer Applications (BCA)</span><span class="text-slate-500">Gujarat University</span></li>
+          </ul>
+        </div>
+
+        <div class="bg-white p-6 rounded-2xl border border-slate-200/90 shadow-sm">
+          <h3 class="font-display font-bold text-base text-navy uppercase tracking-wide text-xs text-slate-400">Certifications</h3>
+          <ul class="mt-3 space-y-2.5 text-sm">
+            <li class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-navy">Certified Six Sigma Black Belt</span>
+              <span class="px-2.5 py-0.5 rounded bg-blue-50 text-fintech text-xs font-semibold">KPMG</span>
+            </li>
+            <li class="flex items-center justify-between gap-2">
+              <span class="font-semibold text-navy">PMP Certification Training</span>
+              <span class="px-2.5 py-0.5 rounded bg-slate-100 text-slate-700 text-xs font-semibold">Simplilearn</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer & Contact CTA -->
+  <footer id="contact" class="bg-navy text-white py-14 sm:py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-slate-800">
+        <div class="max-w-xl">
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl">Building the next wave of Digital Lending?</h2>
+          <p class="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+            I’m actively exploring Product Manager and Senior/Associate Product Manager opportunities in Fintech, Digital Lending, Onboarding, and Payments. Let’s connect.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="mailto:shilpa.9.21@gmail.com" class="px-5 py-3 rounded-xl bg-fintech hover:bg-blue-600 text-white font-semibold text-sm transition">
+            Email Shilpa
+          </a>
+          <button onclick="openResumeModal()" class="px-5 py-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-semibold text-sm border border-slate-700 transition">
+            Resume
+          </button>
+          <a href="https://www.linkedin.com/in/shilpa-jain-9625a4241" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white text-navy hover:bg-slate-100 font-semibold text-sm transition">
+            LinkedIn Profile
+          </a>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+        <p>© 2026 Shilpa Jain • Ahmedabad, India • +91 63513 50894</p>
+        <p>Fintech Product Management Portfolio</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Deep-Dive Modal -->
+  <div id="case-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm p-4 sm:p-6">
+    <div class="max-w-2xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-8">
+      <div class="flex items-center justify-between px-6 py-4 bg-slate-50 border-b border-slate-200">
+        <span id="modal-tag" class="text-xs font-bold uppercase tracking-wider text-fintech">Case Study</span>
+        <button onclick="closeCaseModal()" class="p-1.5 rounded-lg text-slate-500 hover:bg-slate-200/70 hover:text-slate-900" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-6">
+        <h3 id="modal-title" class="font-display font-extrabold text-2xl text-navy"></h3>
+        <div id="modal-metrics" class="grid grid-cols-2 sm:grid-cols-3 gap-3 p-4 rounded-xl bg-slate-50 border border-slate-200/80"></div>
+        <div class="space-y-4 text-sm text-slate-600 leading-relaxed" id="modal-body"></div>
+      </div>
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+        <button onclick="closeCaseModal()" class="px-4 py-2 rounded-lg bg-navy text-white text-sm font-semibold hover:bg-slate-800 transition">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Resume Modal -->
+  <div id="resume-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/70 backdrop-blur-sm p-3 sm:p-6">
+    <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden my-4">
+      <!-- Top Action Bar -->
+      <div class="no-print flex flex-wrap items-center justify-between gap-3 px-6 py-4 bg-navy text-white">
+        <div>
+          <span class="font-display font-bold text-base">Product Manager Resume</span>
+          <span class="block text-xs text-slate-300">Tailored for Fintech, Digital Lending &amp; Onboarding Roles</span>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <button onclick="window.print()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-fintech hover:bg-blue-600 text-white text-xs font-semibold transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+            Print / Save as PDF
+          </button>
+          <button onclick="closeResumeModal()" class="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200" aria-label="Close Resume">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Printable Resume Content -->
+      <div id="resume-printable" class="p-6 sm:p-10 text-slate-800 text-[13px] leading-relaxed space-y-5">
+        <!-- Resume Header -->
+        <div class="border-b-2 border-navy pb-4">
+          <h1 class="font-display font-extrabold text-2xl sm:text-3xl text-navy tracking-tight">SHILPA JAIN</h1>
+          <p class="font-bold text-fintech text-xs sm:text-sm tracking-wide mt-0.5">
+            PRODUCT MANAGER &nbsp;|&nbsp; FINTECH, DIGITAL LENDING &amp; ONBOARDING (LOS, LMS, VKYC)
+          </p>
+          <p class="text-xs text-slate-600 mt-2">
+            Ahmedabad, India &nbsp;|&nbsp; +91 63513 50894 &nbsp;|&nbsp; shilpa.9.21@gmail.com &nbsp;|&nbsp; linkedin.com/in/shilpa-jain-9625a4241
+          </p>
+        </div>
+
+        <!-- Summary -->
+        <div>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-2">Professional Summary</h2>
+          <p class="text-slate-700">
+            Product Manager with 12+ years of domain experience building, scaling, and optimizing digital lending, onboarding, and KYC platforms across Retail Banking (HDFC Bank) and Enterprise Fintech SaaS (Lentra AI). Proven track record of owning end-to-end product lifecycles—from product discovery, user journey mapping, and PRD authoring to Agile sprint prioritization and PAN-India Go-To-Market (GTM) launches. Specialized in eliminating funnel drop-offs and operational bottlenecks across Loan Origination Systems (LOS), Video KYC, and instant loan disbursal workflows, delivering ~30% operational productivity gains and 10-second straight-through processing (STP) loan journeys.
+          </p>
+        </div>
+
+        <!-- Core Competencies -->
+        <div>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-2">Core Product &amp; Domain Competencies</h2>
+          <ul class="space-y-1 text-slate-700">
+            <li><strong>Product Management:</strong> Product Discovery, Product Strategy &amp; Roadmapping, PRDs &amp; User Stories, Prioritization (RICE, MoSCoW), Go-To-Market (GTM) Execution, Customer Journey Mapping, Conversion Funnel Optimization, Agile &amp; Scrum</li>
+            <li><strong>Fintech &amp; Lending Domain:</strong> Loan Origination Systems (LOS), Lending Management Systems (LMS), Video KYC (VKYC), Instant Personal Loans, Consumer Durable &amp; Two-Wheeler Lending, e-Mandate / NACH Automation, Credit Engines (BREX, Multi-Bureau), Straight-Through Processing (STP), RBI Regulatory Compliance</li>
+            <li><strong>Technical &amp; Analytical Fluency:</strong> REST API Validation (Postman), Funnel Analytics &amp; KPI Reporting, Phased Rollouts &amp; Experimentation, Wireframing &amp; User Flows, User Acceptance Testing (UAT), Vendor Management (Nucleus Software, FinnOne)</li>
+          </ul>
+        </div>
+
+        <!-- Experience -->
+        <div>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-2.5">Professional Experience</h2>
+
+          <div class="mb-3.5">
+            <div class="flex flex-wrap justify-between font-bold text-navy">
+              <span>Product Management Fellow &amp; Independent Consultant (Career Sabbatical)</span>
+              <span>June 2023 – Present</span>
+            </div>
+            <div class="text-xs italic text-slate-500 mb-1">Independent Fintech &amp; Product Portfolio | Ahmedabad, India</div>
+            <p class="text-slate-700">
+              Completed dedicated family sabbatical while transitioning 12+ years of Banking and Fintech SaaS expertise into Product Management—mastering Product-Led Growth (PLG), Product-Market Fit (PMF), MVP scoping, and user research frameworks, and authoring end-to-end PRDs and wireframes.
+            </p>
+          </div>
+
+          <div class="mb-3.5">
+            <div class="flex flex-wrap justify-between font-bold text-navy">
+              <span>Product Owner / Senior Business Analyst – Digital Lending &amp; Onboarding</span>
+              <span>November 2021 – May 2023</span>
+            </div>
+            <div class="text-xs italic text-slate-500 mb-1">Lentra AI | Ahmedabad, India</div>
+            <ul class="list-disc list-inside space-y-1 text-slate-700">
+              <li><strong>Product Strategy &amp; VKYC Rollout:</strong> Owned product configuration, compliance workflows, and enterprise GTM delivery for Video KYC (VKYC) and digital onboarding platforms across 5+ Tier-1 banks and NBFCs (HDFC Bank, Federal Bank, Aditya Birla Finance, HDB Financial Services, TVS Credit), improving operational productivity by ~30% and lowering KYC cost per disbursal.</li>
+              <li><strong>PRDs &amp; API-Led Architecture:</strong> Authored PRDs, user stories, and functional specifications for modular lending products (GoNoGo, Multi-Bureau, BREX, LMS, Video PD, GoGetr, FileX), validating REST APIs via Postman to ensure low-latency client integration.</li>
+              <li><strong>Agile Delivery &amp; Funnel Optimization:</strong> Led Agile Scrum ceremonies and iterated on VKYC user flows with enterprise banking stakeholders—improving first-attempt verification completion and shipping compliant Consumer Durable and Two-Wheeler journeys on schedule.</li>
+            </ul>
+          </div>
+
+          <div class="mb-3.5">
+            <div class="flex flex-wrap justify-between font-bold text-navy">
+              <span>Product Owner / Deputy Manager – Digital Lending &amp; Transformation</span>
+              <span>August 2012 – September 2021</span>
+            </div>
+            <div class="text-xs italic text-slate-500 mb-1">HDFC Bank | India</div>
+            <ul class="list-disc list-inside space-y-1 text-slate-700">
+              <li><strong>Flagship Instant Lending ('PL 10 Seconds'):</strong> Spearheaded end-to-end product execution for HDFC Bank’s flagship 'PL 10 Seconds' instant personal loan journey, re-engineering legacy underwriting and FinnOne disbursement workflows into a zero-touch, 10-second STP experience for pre-approved customers.</li>
+              <li><strong>e-Mandate &amp; Disbursal Digitization:</strong> Owned product enhancements for digital e-Mandate and automated disbursement workflows, cutting mandate registration turnaround time from days to minutes and significantly reducing NACH rejections across 5 retail asset portfolios PAN-India.</li>
+              <li><strong>Cross-Functional Execution &amp; National Enablement:</strong> Orchestrated delivery across credit, risk, compliance, operations, and Nucleus Software (FinnOne), leading UAT and enablement across 500+ banking locations nationwide.</li>
+            </ul>
+          </div>
+
+          <div>
+            <div class="flex flex-wrap justify-between font-bold text-navy">
+              <span>Investment Associate</span>
+              <span>September 2008 – July 2012</span>
+            </div>
+            <div class="text-xs italic text-slate-500 mb-1">Arihant Investments | Rajasthan, India</div>
+            <p class="text-slate-700">Managed investment portfolios and financial planning for High-Net-Worth Individual (HNI) clients, translating client risk appetites into tailored wealth advisory solutions.</p>
+          </div>
+        </div>
+
+        <!-- Product Portfolio -->
+        <div>
+          <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-2">Product Portfolio &amp; Case Studies</h2>
+          <ul class="list-disc list-inside space-y-1 text-slate-700">
+            <li><strong>Digital Lending &amp; VKYC Onboarding Case Study:</strong> Structured product teardown detailing regulatory vs. conversion trade-offs, API orchestration, and funnel optimization strategies for retail lending onboarding.</li>
+            <li><strong>VitaFit – Consumer Health &amp; Retention PRD:</strong> Authored end-to-end PRD, user personas, onboarding journeys, wireframes, and RICE-prioritized MVP roadmap for a digital fitness engagement platform focused on habit formation and retention.</li>
+          </ul>
+        </div>
+
+        <!-- Education & Certifications -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+          <div>
+            <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-1.5">Education</h2>
+            <ul class="space-y-0.5 text-slate-700">
+              <li><strong>MBA</strong> – IIPM Ahmedabad</li>
+              <li><strong>CMA – Inter</strong> – Institute of Cost Accountants of India</li>
+              <li><strong>BCA</strong> – Gujarat University</li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="font-display font-bold text-xs uppercase tracking-wider text-navy border-b border-slate-200 pb-1 mb-1.5">Certifications</h2>
+            <ul class="space-y-0.5 text-slate-700">
+              <li><strong>Certified Six Sigma Black Belt</strong> – KPMG</li>
+              <li><strong>PMP Certification Training</strong> – Simplilearn</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const caseData = {
+      hdfc: {
+        tag: 'Enterprise Banking • HDFC Bank',
+        title: "Scaling 'PL 10 Seconds' & e-Mandate Automation Across 5 Retail Portfolios",
+        metrics: [
+          { label: 'Loan Disbursal TAT', value: '10 Sec STP' },
+          { label: 'e-Mandate TAT', value: 'Days → Minutes' },
+          { label: 'Branch Enablement', value: '500+ Locations' }
+        ],
+        sections: [
+          {
+            heading: 'Context & Problem',
+            text: 'Manual underwriting handoffs, legacy FinnOne batch processing, and physical NACH mandate registrations caused multi-day disbursal delays and high mandate rejection rates across Personal, Auto, Two-Wheeler, Consumer Durable, and Microfinance portfolios.'
+          },
+          {
+            heading: 'Product Execution & Cross-Functional Ownership',
+            text: 'Spearheaded end-to-end product execution across internal credit, risk, compliance, operations, and external vendor Nucleus Software (FinnOne). Re-engineered eligibility rules and automated e-Mandate registration journeys, executing phased regional pilots before scaling PAN-India.'
+          },
+          {
+            heading: 'Business Impact',
+            text: 'Delivered zero-touch 10-second straight-through processing (STP) for pre-approved Personal Loan customers, compressed mandate registration from days to minutes, significantly lowered NACH bounce/rejection rates, and drove smooth nationwide adoption across 500+ locations.'
+          }
+        ]
+      },
+      lentra: {
+        tag: 'B2B Fintech SaaS • Lentra AI',
+        title: 'Enterprise Video KYC (VKYC) & Modular Lending API Rollout',
+        metrics: [
+          { label: 'Ops Productivity', value: '+30% Gain' },
+          { label: 'Enterprise Clients', value: '5+ Tier-1 Banks/NBFCs' },
+          { label: 'Core Stack', value: 'VKYC, BREX, LMS' }
+        ],
+        sections: [
+          {
+            heading: 'Context & Problem',
+            text: 'Tier-1 banks and NBFCs faced steep digital onboarding drop-offs, fragmented bureau/underwriting checks, and high KYC verification costs per disbursed loan.'
+          },
+          {
+            heading: 'Product Strategy & API Orchestration',
+            text: 'Owned product configuration, RBI compliance workflows, and GTM delivery for VKYC and modular lending products (GoNoGo, Multi-Bureau, BREX, LMS, Video PD, GoGetr, FileX) across HDFC Bank, Federal Bank, Aditya Birla Finance, HDB Financial Services, and TVS Credit. Authored PRDs and validated REST APIs via Postman.'
+          },
+          {
+            heading: 'Business Impact',
+            text: 'Improved operational productivity by ~30%, lowered KYC cost per disbursal, boosted first-attempt VKYC completion rates, and accelerated enterprise client go-lives.'
+          }
+        ]
+      },
+      teardown: {
+        tag: 'Product Strategy • Funnel Teardown',
+        title: 'Digital Lending & VKYC Onboarding: Balancing RBI Compliance vs. Conversion',
+        metrics: [
+          { label: 'Target Funnel', value: 'Lead → Disbursal' },
+          { label: 'Primary Lever', value: 'Async Fallbacks' },
+          { label: 'Key Metric', value: '1st-Attempt Pass %' }
+        ],
+        sections: [
+          {
+            heading: 'Problem Statement',
+            text: 'In mobile lending journeys, rigid linear Video KYC flows suffer high abandonment due to low bandwidth, peak-hour agent wait times, and minor PAN/Aadhaar address mismatches.'
+          },
+          {
+            heading: 'Proposed Product Architecture',
+            text: 'Designed a progressive profiling and smart routing flow: pre-validating identity via DigiLocker and penny-drop APIs before invoking live VKYC, paired with bandwidth detection, automated document OCR pre-checks, and scheduled callback slots.'
+          },
+          {
+            heading: 'Success Metrics',
+            text: 'Measured via first-attempt VKYC completion rate, median verification turnaround time, agent utilization ratio, and overall application-to-disbursal conversion.'
+          }
+        ]
+      },
+      vitafit: {
+        tag: '0-to-1 Consumer Product • PRD & Roadmap',
+        title: 'VitaFit – Consumer Health & Habit Retention Platform',
+        metrics: [
+          { label: 'Prioritization', value: 'RICE Framework' },
+          { label: 'North Star', value: 'Day-30 Retention' },
+          { label: 'Artifacts', value: 'PRD + Wireframes' }
+        ],
+        sections: [
+          {
+            heading: 'Problem Statement',
+            text: 'Consumer wellness apps experience sharp Week-1 churn caused by complex goal-setting onboarding and generic notification fatigue.'
+          },
+          {
+            heading: 'Product Discovery & MVP Scoping',
+            text: 'Defined core user personas, mapped frictionless 3-step onboarding flows, authored complete functional user stories and wireframes, and ranked MVP features using RICE scoring to prioritize micro-habit streaks and peer accountability challenges.'
+          }
+        ]
+      }
+    };
+
+    function openCaseModal(id) {
+      const data = caseData[id];
+      if (!data) return;
+      document.getElementById('modal-tag').textContent = data.tag;
+      document.getElementById('modal-title').textContent = data.title;
+
+      const metricsHtml = data.metrics.map(m => `
+        <div>
+          <span class="text-[11px] uppercase tracking-wider text-slate-400 block">${m.label}</span>
+          <span class="font-display font-bold text-base text-navy">${m.value}</span>
+        </div>
+      `).join('');
+      document.getElementById('modal-metrics').innerHTML = metricsHtml;
+
+      const bodyHtml = data.sections.map(s => `
+        <div>
+          <h4 class="font-display font-bold text-base text-navy mb-1">${s.heading}</h4>
+          <p>${s.text}</p>
+        </div>
+      `).join('');
+      document.getElementById('modal-body').innerHTML = bodyHtml;
+
+      document.getElementById('case-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeCaseModal() {
+      document.getElementById('case-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function openResumeModal() {
+      document.getElementById('resume-modal').classList.remove('hidden');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeResumeModal() {
+      document.getElementById('resume-modal').classList.add('hidden');
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    function filterCases(category) {
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        if (btn.dataset.filter === category) {
+          btn.className = 'filter-btn active px-3.5 py-2 rounded-lg text-xs font-semibold bg-navy text-white transition';
+        } else {
+          btn.className = 'filter-btn px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-slate-200 text-slate-600 hover:border-slate-300 transition';
+        }
+      });
+
+      document.querySelectorAll('.case-card').forEach(card => {
+        if (category === 'all' || card.dataset.category === category) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    // Close modals on Escape key
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeCaseModal();
+        closeResumeModal();
+      }
+    });
+  </script>
+</body>
+</html>
